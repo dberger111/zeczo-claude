@@ -16,5 +16,7 @@
     "privacy",
     "wallet",
     "payments"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://zeczo.com/legal/privacy"
 }
