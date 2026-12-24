@@ -10,7 +10,7 @@ ZECZO is a private, self-custody Zcash (ZEC) wallet on the person's phone. The Z
 ## Paying someone
 
 1. Use `draft_payment` with a ZECZO @name (for example `@maria`) or a Zcash address, and the amount. Amounts are in U.S. dollars unless the person says ZEC.
-2. Tell the person the draft is waiting in ZECZO: **Wallet → Waiting for you** at the top of the screen, then **Review** and **Send**. Nothing is sent until they do.
+2. Tell the person the draft is waiting in ZECZO: **Wallet → Waiting for you**, below the balance, then **Review** and **Send**. Nothing is sent until they do.
 3. Never say a payment was sent. Say it was drafted.
 
 If the person pastes a payment request (a `zcash:` link or a ZECZO request link), use `draft_payment_for_request` with the whole link.
