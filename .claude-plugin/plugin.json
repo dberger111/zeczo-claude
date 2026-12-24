@@ -1,0 +1,20 @@
+{
+  "name": "zeczo",
+  "displayName": "ZECZO",
+  "version": "1.0.0",
+  "description": "ZECZO for Claude: ask Claude to draft private Zcash payments, split bills and request money. You, not Claude, control every send.",
+  "author": {
+    "name": "UpLevel Labs, Inc.",
+    "email": "support@zeczo.com",
+    "url": "https://zeczo.com"
+  },
+  "homepage": "https://zeczo.com/claude",
+  "license": "MIT",
+  "keywords": [
+    "zcash",
+    "zec",
+    "privacy",
+    "wallet",
+    "payments"
+  ]
+}

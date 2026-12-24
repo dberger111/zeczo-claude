@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zeczo": {
+      "type": "http",
+      "url": "https://zeczo.com/mcp/claude"
+    }
+  }
+}

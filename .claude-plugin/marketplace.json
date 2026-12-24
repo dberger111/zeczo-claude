@@ -1,0 +1,8 @@
+{
+  "name": "zeczo",
+  "owner": { "name": "UpLevel Labs, Inc.", "email": "support@zeczo.com" },
+  "metadata": { "description": "The ZECZO plugin for Claude." },
+  "plugins": [
+    { "name": "zeczo", "source": "./", "description": "ZECZO for Claude: ask Claude to draft private Zcash payments, split bills and request money. You, not Claude, control every send." }
+  ]
+}
